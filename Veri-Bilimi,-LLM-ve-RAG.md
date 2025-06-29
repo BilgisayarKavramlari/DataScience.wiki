@@ -1,7 +1,7 @@
 Veri bilimi alanındaki hemen her şirketin uygulama ihtiyacı olabilecek temel kodlar ve güncel LLM, RAG gibi yapay zeka kodlarını içeren repository'dir. 
 
 Repo içerisindeki Temel Veri Bilimi Uygulamaları : 
-* Müşteri Segmentasyonu
+[Müşteri Segmentasyonu](https://github.com/BilgisayarKavramlari/DataScience/blob/main/customer-segmentation.ipynb)
 * Talep Tahmini
 * Finansal Tahmin
 * Satış Anomali Tespiti
